@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GymForce One Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root, .theme-dark {
+        --color-brand-primary: 0 245 212; /* #00F5D4 */
+        --color-brand-secondary: 0 184 212; /* #00B8D4 */
+        --color-brand-accent: 255 45 154; /* #FF2D9A */
+        --color-dark-1: 17 24 39; /* Page BG */
+        --color-dark-2: 31 41 55; /* Card BG */
+        --color-dark-3: 55 65 81; /* Border/Hover BG */
+        --color-light-1: 249 250 251; /* Main Text */
+        --color-light-2: 229 231 235; /* Sub Text */
+      }
+      .theme-daylight {
+        --color-brand-primary: 2 132 199;    /* sky-600 */
+        --color-brand-secondary: 14 165 233; /* sky-500 */
+        --color-brand-accent: 244 63 94;     /* rose-500 */
+        --color-dark-1: 248 250 252;      /* slate-50 Page BG */
+        --color-dark-2: 255 255 255;        /* white Card BG */
+        --color-dark-3: 226 232 240;      /* slate-200 Border/Header BG */
+        --color-light-1: 51 65 85;         /* slate-700 Main Text */
+        --color-light-2: 100 116 139;      /* slate-500 Sub Text */
+      }
+      .theme-synthwave {
+        --color-brand-primary: 255 110 234; /* #ff6eea */
+        --color-brand-secondary: 78 221 255; /* #4eddff */
+        --color-brand-accent: 249 255 0; /* #f9ff00 */
+        --color-dark-1: 29 21 54; /* #1d1536 Page BG */
+        --color-dark-2: 44 29 80; /* #2c1d50 Card BG */
+        --color-dark-3: 65 46 112; /* #412e70 Border */
+        --color-light-1: 231 229 255; /* #e7e5ff Main Text */
+        --color-light-2: 209 205 255; /* #d1cdff Sub Text */
+      }
+      .theme-forest {
+        --color-brand-primary: 52 211 153; /* emerald-400 */
+        --color-brand-secondary: 110 231 183; /* emerald-300 */
+        --color-brand-accent: 251 191 36; /* amber-400 */
+        --color-dark-1: 28 36 33; /* #1c2421 */
+        --color-dark-2: 38 49 45; /* #26312d */
+        --color-dark-3: 55 69 64; /* #374540 */
+        --color-light-1: 236 232 225; /* #ece8e1 */
+        --color-light-2: 181 190 186; /* #b5beba */
+      }
+      .theme-ocean {
+        --color-brand-primary: 34 211 238; /* cyan-400 */
+        --color-brand-secondary: 56 189 248; /* sky-400 */
+        --color-brand-accent: 244 63 94; /* rose-500 */
+        --color-dark-1: 15 23 42; /* slate-900 */
+        --color-dark-2: 30 41 59; /* slate-800 */
+        --color-dark-3: 51 65 85; /* slate-700 */
+        --color-light-1: 226 232 240; /* slate-200 */
+        --color-light-2: 148 163 184; /* slate-400 */
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': 'rgb(var(--color-brand-primary) / <alpha-value>)',
+              'brand-secondary': 'rgb(var(--color-brand-secondary) / <alpha-value>)',
+              'brand-accent': 'rgb(var(--color-brand-accent) / <alpha-value>)',
+              'dark-1': 'rgb(var(--color-dark-1) / <alpha-value>)',
+              'dark-2': 'rgb(var(--color-dark-2) / <alpha-value>)',
+              'dark-3': 'rgb(var(--color-dark-3) / <alpha-value>)',
+              'light-1': 'rgb(var(--color-light-1) / <alpha-value>)',
+              'light-2': 'rgb(var(--color-light-2) / <alpha-value>)',
+            },
+            fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              'slide-up': {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.3s ease-out forwards',
+              'slide-up': 'slide-up 0.4s ease-out forwards',
+            },
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "marked": "https://aistudiocdn.com/marked@^17.0.0",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@^2.81.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

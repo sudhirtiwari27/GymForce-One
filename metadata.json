@@ -1,0 +1,5 @@
+{
+  "name": "Macscon - GymForce One - Sample",
+  "description": "A comprehensive gym management application for Administrators, Employees, and Members. Each role has a tailored dashboard to manage schedules, track progress, and view key metrics.",
+  "requestFramePermissions": []
+}
